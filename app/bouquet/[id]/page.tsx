@@ -37,7 +37,6 @@ export default async function BouquetPage(props: Params) {
           priority
         />
       </Link>
-      <h2 className="text-lg mb-14 ">Hi, I made this bouquet for you!</h2>
       <Bouquet bouquet={data} />
       <p className="text-sm text-gray-500">
         made with digibouquet, a tool by{" "}
